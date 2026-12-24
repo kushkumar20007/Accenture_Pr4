@@ -19,7 +19,9 @@ This project turns HR data into an interactive dashboard that helps answer:
 - 🚪 Who is leaving, and why?
 - 💰 How does salary vary by department, level, gender and city?
 - 🏆 Where are the high performers and promotions?
- 
+ ## 🎥 Video Demonstration
+
+[![Watch Video](https://img.shields.io/badge/🎥-Watch_Video-red?style=for-the-badge)](Video) 
 ## ⚡ At a Glance
  
 | 👥 Employees | ✅ Attrition records | 🏢 Departments | 📍 Locations | 🧾 Recruitment rows |
