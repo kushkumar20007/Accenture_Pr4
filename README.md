@@ -21,7 +21,7 @@ This project turns HR data into an interactive dashboard that helps answer:
 - 🏆 Where are the high performers and promotions?
  ## 🎥 Video Demonstration
 
-[![Watch Video](https://img.shields.io/badge/🎥-Watch_Video-red?style=for-the-badge)](Video) 
+[![Watch Video](https://img.shields.io/badge/🎥-Watch_Video-red?style=for-the-badge)](https://drive.google.com/file/d/1RVzDwL4HN7tRSKfFxeK4Q8DvP4GNtHNl/view?usp=sharing) 
 ## ⚡ At a Glance
  
 | 👥 Employees | ✅ Attrition records | 🏢 Departments | 📍 Locations | 🧾 Recruitment rows |
